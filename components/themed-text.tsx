@@ -1,5 +1,4 @@
-import { StyleSheet, Text, type TextProps } from 'react-native';
-
+import { Text, type TextProps, StyleSheet } from 'react-native';
 import { useThemeColor } from '@/hooks/use-theme-color';
 
 export type ThemedTextProps = TextProps & {
@@ -58,3 +57,4 @@ const styles = StyleSheet.create({
     color: '#0a7ea4',
   },
 });
+
